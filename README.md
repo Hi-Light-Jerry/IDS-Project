@@ -2,7 +2,7 @@
 ## Team members
 
 - Jerry Gu(S2785099),Hi-Light-Jerry
-- Roger Wang()
+- Roger Wang(S2981553),RogerWang6
 - Qingxin Geng(S2994685),Peter9985666
 - Tianao Chen(S3005903),Cxy0714-0221
 - Wenbo Tang(S2929982),Wenbohub1224
