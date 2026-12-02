@@ -111,7 +111,7 @@ Two comparisons: the busiest hour within each group, and the difference between 
 
 ---
 
-# How to read the hourly curves
+# Working-day rentals peak at 18:00 in three seasons and at 08:00 in winter
 
 Each point is a **mean**: total rentals in that group divided by its number of operating observations.
 
@@ -182,7 +182,7 @@ First term = fitted non-working mean. Coefficient of **W** = fitted working-day 
 
 ---
 
-# Day-to-day variation at 08:00
+# Working-day rentals vary more at 08:00 in every season  
 
 **Residual** = observed rentals minus fitted rentals. Each box shows the middle half of the residuals in its group.
 
